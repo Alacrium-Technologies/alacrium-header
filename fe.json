@@ -1,0 +1,5 @@
+{
+  "$schema": "https://fe.frustrated.dev/schemas/v1/fe.schema.json",
+  "name": "fe:header",
+  "platform": "github:Alacrium-Technologies/alacrium-platform/platform.json"
+}
